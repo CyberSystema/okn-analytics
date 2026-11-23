@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-16T05:26:53.261442",
+  "generated_at": "2026-11-23T06:26:36.382082",
   "analysis": {
     "meta": {
-      "generated_at": "2026-11-16T05:26:38.999998",
+      "generated_at": "2026-11-23T06:26:26.431609",
       "total_posts": 143,
       "platforms": [
         "instagram",
@@ -1215,7 +1215,7 @@
       {
         "priority": "high",
         "category": "content",
-        "message": "Viral content on Instagram: Image, Short Video, Carousel. Create more content in these formats."
+        "message": "Viral content on Instagram: Short Video, Carousel, Image. Create more content in these formats."
       },
       {
         "priority": "high",
@@ -1939,7 +1939,7 @@
   "forecast": {
     "horizon_days": 0,
     "method_used": "prophet",
-    "generated_at": "2026-11-16T05:26:39.422495",
+    "generated_at": "2026-11-23T06:26:26.784925",
     "reach": {
       "method": "prophet",
       "historical_weeks": 44,
@@ -1973,7 +1973,7 @@
     "instagram_forecast": {
       "horizon_days": 0,
       "method_used": "prophet",
-      "generated_at": "2026-11-16T05:26:39.765381",
+      "generated_at": "2026-11-23T06:26:27.054611",
       "reach": {
         "method": "prophet",
         "historical_weeks": 41,
@@ -2009,7 +2009,7 @@
     "tiktok_forecast": {
       "horizon_days": 0,
       "method_used": "prophet",
-      "generated_at": "2026-11-16T05:26:39.978914",
+      "generated_at": "2026-11-23T06:26:27.226338",
       "reach": {
         "method": "linear_trend_ma",
         "historical_weeks": 5,
